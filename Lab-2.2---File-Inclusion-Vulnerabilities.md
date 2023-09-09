@@ -62,5 +62,5 @@ Restart the local php server with the following switches
 
 Deliverable 4.  Figure out how to include a rfi.php that executes a single command of your choice.  The example executes ifconfig.
 
-![image](https://github.com/jude-lindale/SEC-480/assets/70959569/a2e31478-669d-4cdb-88c7-3562853d19ee)
+### ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/a2e31478-669d-4cdb-88c7-3562853d19ee)
 
