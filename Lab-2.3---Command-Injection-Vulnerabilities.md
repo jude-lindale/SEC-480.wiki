@@ -45,3 +45,5 @@ Note that the http parameters are not visible in the url, this is because we are
 ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/9fd58d5a-d5a6-4400-a3eb-d991d9055b01)
 
 ### Deliverable 3.  Write a technical article on command injection.  If you remember sec335, [shellshock](https://en.wikipedia.org/wiki/Shellshock_(software_bug)) was an example of this type of vulnerability.
+
+https://github.com/jude-lindale/SEC-480/wiki/Command-Injection
