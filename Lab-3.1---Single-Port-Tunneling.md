@@ -21,7 +21,7 @@ On Kali, Invoke an additional SSH session
 - N means don't execute a remote command
 - L binds kali local address 0.0.0.0 port 9111 to remote address 10.0.17.200 port 8787 (change this to yours)
 
-Deliverable 1.  Observe the screenshot below, be sure to pick a different remote port for your python web server and bind to that port using your ssh command.
+**Deliverable 1.  Observe the screenshot below, be sure to pick a different remote port for your python web server and bind to that port using your ssh command.**
 
 ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/9fefb7b6-cf4e-4dd6-8591-75f916137571)
 
@@ -33,7 +33,7 @@ Step 1.  Let's replicate that limited shell scenario from a traditional ssh sess
   - invoke a bash reverse shell on rocky
   - catch the shell on kali (this simulates our limited non/ssh shell)
 
-Deliverable 2.  Provide a screenshot similar to the one below that shows the invocation and catching of the reverse shell.
+**Deliverable 2.  Provide a screenshot similar to the one below that shows the invocation and catching of the reverse shell.**
 
 ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/ecbc2606-3858-46b4-84a6-6c405066f5b2)
 
@@ -58,7 +58,7 @@ Now, on rocky, you are going to connect back to kali with the following syntax. 
        ssh -o StrictHostKeyChecking=no -T -R 7000:localhost:8111 throwaway@10.0.17.50 -i throwaway
 
 
-Deliverable 3.  Provide a screenshot similar to the one below that shows the ssh reverse tunnel from rocky to kali being invoked (1) and the evidence of a successful curl through the tunnel (2).
+**Deliverable 3.  Provide a screenshot similar to the one below that shows the ssh reverse tunnel from rocky to kali being invoked (1) and the evidence of a successful curl through the tunnel (2).**
 
 ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/8bbe2951-0e59-4c86-99b4-e3a1aca376c6)
 
