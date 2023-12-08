@@ -26,10 +26,10 @@
 ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/91517a81-71f5-40ce-99b7-c19142b2f416)
 
 10. Fuzzer2 when run changes the EIP of bert the highlighted number will be used in a command.
-![image](https://github.com/jude-lindale/SEC-480/assets/70959569/2be4ef9c-1118-4527-aaa0-b0fa27086e88)
+![image](https://github.com/jude-lindale/SEC-480/assets/70959569/a626e5b1-146d-4ef5-8747-510b63319237)
 
 11. the command provides and offset
-![image](https://github.com/jude-lindale/SEC-480/assets/70959569/9f4eb9cb-2413-4753-93fd-3a59ed73da2a)
+![image](https://github.com/jude-lindale/SEC-480/assets/70959569/2decf5d0-d641-41cd-a964-403cfa2a912d)
 
 12. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/ab2d16ef-417f-4323-bf6f-76a881ecf24d)
 
