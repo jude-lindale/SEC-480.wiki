@@ -31,25 +31,24 @@
 11. the command provides and offset
 ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/2decf5d0-d641-41cd-a964-403cfa2a912d)
 
-12. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/ab2d16ef-417f-4323-bf6f-76a881ecf24d)
+12. 
+ ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/78f30fb0-0d33-4f79-aed5-4d5455717a12)
 
-13. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/78f30fb0-0d33-4f79-aed5-4d5455717a12)
+13. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/a6e74781-aa2c-49fc-a8d1-b710eb85eac5)
 
-14. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/a6e74781-aa2c-49fc-a8d1-b710eb85eac5)
+14. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/38c686fc-37df-4c8c-94a2-0472d0f5a239)
 
-15. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/38c686fc-37df-4c8c-94a2-0472d0f5a239)
+15. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/b4e2d009-20c3-492a-8d29-b65897a22508)
 
-16. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/b4e2d009-20c3-492a-8d29-b65897a22508)
+16. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/7406e10a-289b-4f79-9a8c-49f9ae1b98f4)
 
-17. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/7406e10a-289b-4f79-9a8c-49f9ae1b98f4)
+17. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/260c9730-52af-452a-b511-fdd841b041e2)
 
-18. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/260c9730-52af-452a-b511-fdd841b041e2)
+18. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/94e0d0ad-9913-4f21-99b8-f4ddd802bca9)
 
-19. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/94e0d0ad-9913-4f21-99b8-f4ddd802bca9)
+19. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/77a74fef-e7d1-420d-8d7d-9710ee964442)
 
-20. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/77a74fef-e7d1-420d-8d7d-9710ee964442)
-
-21. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/fd470f8d-95f3-43da-b097-58724a96a7cf)
+20. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/fd470f8d-95f3-43da-b097-58724a96a7cf)
 
 
 
