@@ -34,7 +34,13 @@
 
 18. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/7406e10a-289b-4f79-9a8c-49f9ae1b98f4)
 
-19. 
+19. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/260c9730-52af-452a-b511-fdd841b041e2)
+
+20. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/94e0d0ad-9913-4f21-99b8-f4ddd802bca9)
+
+21. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/77a74fef-e7d1-420d-8d7d-9710ee964442)
+
+22. ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/fd470f8d-95f3-43da-b097-58724a96a7cf)
 
 
 
