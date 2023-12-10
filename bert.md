@@ -24,7 +24,7 @@
 
 7. The pattern that was created is then added to the fuzzer2 file as shown below.
 
-![image](https://github.com/jude-lindale/SEC-480/assets/70959569/b3c2dd2e-2867-4c4f-a0bf-ca5bf75c5e4f)
+![image](https://github.com/jude-lindale/SEC-480/assets/70959569/921cfbda-c12f-452d-9450-f67911e3b9d3)
 
 8. Restart bert for the next fuzzer.
 
