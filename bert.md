@@ -71,7 +71,7 @@
   - Update the offset variable to "'A' * 1753"
   - Create a variable called eip, and setting it to the address retrieved from the first instance of FFE4
   - Create a badchars variable and pasting the badchars.py output
-  - Update the buffer variable to add the prefix, offset, eip, and badchars variables together
+  - Update the buffer variable to add the prefix, offset and eip variables together
 
 ![image](https://github.com/jude-lindale/SEC-480/assets/70959569/94e0d0ad-9913-4f21-99b8-f4ddd802bca9)
 
